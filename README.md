@@ -1,61 +1,25 @@
-# Danton.org
+![DietIA — Nutrição personalizada com inteligência artificial](assets/banner.svg)
 
-**Organização de engenharia de software voltada ao desenvolvimento de aplicações com Inteligência Artificial, plataformas web modernas e jogos digitais.**
+A **DietIA** aproxima pacientes e nutricionistas entre as consultas. Pelo WhatsApp, o paciente envia uma foto do prato, grava um áudio ou escreve o que comeu. O **Chiqo**, nosso assistente com inteligência artificial, organiza essas informações no diário alimentar.
 
-Nossos projetos combinam arquitetura limpa, testes automatizados e entrega contínua para transformar ideias acadêmicas e de produto em software confiável.
+Na plataforma web, paciente e nutricionista acompanham o histórico de refeições. Com esses registros, o profissional pode identificar dificuldades na rotina e ajustar o plano alimentar junto com o paciente.
 
-> [!IMPORTANT]
-> **Foco Técnico:**
-> - **IA Aplicada & HealthTech:** agentes multimodais, RAG híbrido, automação conversacional e sistemas baseados em dados.
-> - **Qualidade de Software:** arquitetura modular, CI/CD obrigatório, revisão de código e documentação padronizada.
+## Projetos
 
----
+- **[DietIA](https://github.com/Danton-org/DietIA)** reúne o Chiqo, o diário alimentar e o painel de acompanhamento nutricional. O repositório é privado e o produto está em desenvolvimento.
+- **[Mendel](https://github.com/Danton-org/mendel)** permite testar conversas e integrações com a Evolution API em uma interface web.
 
-## Projetos Oficiais
+## Equipe
 
-| Repositório | Escopo | Stack Principal | Status |
-| :--- | :--- | :--- | :---: |
-| [**Danton-org/DietIA**](https://github.com/Danton-org/DietIA) | Plataforma de nutrição personalizada movida por IA multimodal (texto, áudio e foto), assistente **Chiqo** via WhatsApp e Plataforma Web do Paciente/Nutricionista. | `Python` `FastAPI` `PostgreSQL` `Valkey` `HTMX` `Docker` | Em desenvolvimento ativo |
-| [**Danton-org/mendel**](https://github.com/Danton-org/mendel) | Interface de chat baseada na web e servidor de teste da Evolution API pronto para uso. | `Evolution API` `TypeScript`| Ativo |
+| Integrante | Área de atuação |
+| --- | --- |
+| [Bruno Danton](https://github.com/BrunoDanton) | Arquitetura, backend e inteligência artificial |
+| [Gabriel Santos](https://github.com/gbr-ufs) | Segurança, infraestrutura e entrega contínua |
+| [Eduardo Souza](https://github.com/EdmSouza) | Painel clínico e base de conhecimento |
+| [Dávisson Cavalcante](https://github.com/DavissonC) | Engenharia de software e integrações |
 
----
+## Desenvolvimento
 
-## Contribuidores
+Usamos Python, FastAPI e Pydantic AI no backend, PostgreSQL e Valkey para dados e HTMX na interface web.
 
-| Integrante | Usuário GitHub | Frentes Principais |
-| :--- | :--- | :--- |
-| **Bruno Danton** | `@BrunoDanton` | Fundador, Arquitetura de Software, Backend Python/C#, IA Aplicada & Game Dev |
-| **Gabriel Santos** | `@gbr-ufs` | Segurança, Backend, DevOps, CI/CD & Infraestrutura |
-| **Eduardo Souza** | `@EdmSouza` | Painel Clínico B2B & Base de Conhecimento |
-| **Dávisson Cavalcante** | `@DavissonC` | Colaborador — Engenharia de Software & Integrações |
-
----
-
-## Stack Tecnológica
-
-- **Backend & IA:** **Python 3.12+**, **FastAPI**, **Pydantic / Pydantic-AI**, **SQLAlchemy Async**, **C# / .NET**
-- **Dados & Mensageria:** **PostgreSQL (`pgvector` / `pg_trgm`)**, **Valkey**, **Evolution API (WhatsApp)**
-- **Frontend Web:** **HTML5**, **CSS3**, **JavaScript**, **HTMX**, **Beer CSS**, **Tailwind CSS**
-- **DevOps & Qualidade:** **Docker & Docker Compose**, **GitHub Actions**, **Pytest**, **Ruff**, **Conventional Commits**
-
----
-
-## Padrões de Engenharia & Como Contribuir
-
-1. **Testes e CI obrigatórios:** valide lint, tipagem e testes automatizados localmente antes de abrir um Pull Request.
-2. **Arquitetura limpa e modular:** mantenha regras de domínio isoladas de frameworks e adaptadores externos.
-3. **Conventional Commits:** utilize prefixos semânticos (`feat:`, `fix:`, `refactor:`, `docs:`, `test:`, `chore:`).
-4. **Fluxo de contribuição:** crie uma branch a partir da principal (`git checkout -b feat/sua-melhoria`), valide o CI e abra um Pull Request com contexto claro.
-
-```bash
-git checkout -b feat/nova-funcionalidade
-pytest
-git commit -m "feat: descreva a melhoria"
-```
-
----
-
-## Contato
-
-- **Organização:** [github.com/Danton-org](https://github.com/Danton-org)
-- **Responsável:** [@BrunoDanton](https://github.com/BrunoDanton)
+Para contribuir, crie uma branch a partir da principal, execute os testes do projeto e abra um pull request com a motivação da mudança e os passos para validá-la. Use dados fictícios em exemplos e capturas de tela.
