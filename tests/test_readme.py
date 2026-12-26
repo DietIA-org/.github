@@ -9,5 +9,5 @@ def test_profile():
     assert profile == readme
     assert profile.startswith("# DietIA\n")
     assert "banner" not in profile.lower()
-    for term in ("Chiqo", "Danton-org/DietIA", "Danton-org/mendel"):
+    for term in ("Chiqo", "DietIA-org/DietIA", "DietIA-org/mendel"):
         assert term in profile

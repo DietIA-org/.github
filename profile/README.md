@@ -6,8 +6,8 @@ Na plataforma web, paciente e nutricionista acompanham o histórico de refeiçõ
 
 ## Projetos
 
-- **[DietIA](https://github.com/Danton-org/DietIA)** reúne o Chiqo, o diário alimentar e o painel de acompanhamento nutricional. O repositório é privado e o produto está em desenvolvimento.
-- **[Mendel](https://github.com/Danton-org/mendel)** permite testar conversas e integrações com a Evolution API em uma interface web.
+- **[DietIA](https://github.com/DietIA-org/DietIA)** reúne o Chiqo, o diário alimentar e o painel de acompanhamento nutricional. O repositório é privado e o produto está em desenvolvimento.
+- **[Mendel](https://github.com/DietIA-org/mendel)** permite testar conversas e integrações com a Evolution API em uma interface web.
 
 ## Equipe
 
