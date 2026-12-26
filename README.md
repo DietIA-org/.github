@@ -1,22 +1,13 @@
 # DietIA
 
-A **DietIA** aproxima pacientes e nutricionistas entre as consultas. Pelo WhatsApp, o paciente envia uma foto do prato, grava um áudio ou escreve o que comeu. O **Chiqo**, nosso assistente com inteligência artificial, organiza essas informações no diário alimentar.
+O **DietIA** é uma plataforma de planejamento e acompanhamento nutricional com inteligência artificial. Ele cria cardápios personalizados de acordo com as metas nutricionais, as preferências, as restrições alimentares e o orçamento de cada pessoa.
 
-Na plataforma web, paciente e nutricionista acompanham o histórico de refeições. Com esses registros, o profissional pode identificar dificuldades na rotina e ajustar o plano alimentar junto com o paciente.
+Na plataforma web, você pode consultar o cardápio, criar e compartilhar receitas, calcular o valor nutricional de cada porção e acompanhar o consumo de nutrientes e água. Pelo WhatsApp ou pelo chat da plataforma, o **Chiqo** responde a dúvidas sobre alimentação e registra refeições por texto, áudio ou foto.
 
 ## Projetos
 
-- **[DietIA](https://github.com/DietIA-org/DietIA)** reúne o Chiqo, o diário alimentar e o painel de acompanhamento nutricional. O repositório é privado e o produto está em desenvolvimento.
+- **[DietIA](https://github.com/DietIA-org/DietIA)** é o repositório privado da plataforma. O painel para nutricionistas acompanharem a evolução dos pacientes e definirem metas está em desenvolvimento.
 - **[Mendel](https://github.com/DietIA-org/mendel)** permite testar conversas e integrações com a Evolution API em uma interface web.
-
-## Equipe
-
-| Integrante | Área de atuação |
-| --- | --- |
-| [Bruno Danton](https://github.com/BrunoDanton) | Arquitetura, backend e inteligência artificial |
-| [Gabriel Santos](https://github.com/gbr-ufs) | Segurança, infraestrutura e entrega contínua |
-| [Eduardo Souza](https://github.com/EdmSouza) | Painel clínico e base de conhecimento |
-| [Dávisson Cavalcante](https://github.com/DavissonC) | Engenharia de software e integrações |
 
 ## Desenvolvimento
 
