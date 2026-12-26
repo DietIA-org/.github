@@ -1,4 +1,4 @@
-![DietIA — Nutrição personalizada com inteligência artificial](https://raw.githubusercontent.com/Danton-org/.github/main/assets/banner.svg)
+# DietIA
 
 A **DietIA** aproxima pacientes e nutricionistas entre as consultas. Pelo WhatsApp, o paciente envia uma foto do prato, grava um áudio ou escreve o que comeu. O **Chiqo**, nosso assistente com inteligência artificial, organiza essas informações no diário alimentar.
 
